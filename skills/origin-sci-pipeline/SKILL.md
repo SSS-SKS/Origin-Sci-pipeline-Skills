@@ -19,6 +19,8 @@ Check the environment with `doctor`. Inspect source columns and units with `insp
 - Existing project: `inspect-opju <project.opju>` first. Use `audit-opju <path>` for triage. Preserve manual insets and 3D edits. Start with `init-template update_existing --from <project.opju> --data <table.csv> -o task_config.json` and `writeback.enabled: false`.
 - Cross-project panels: use `compose_figure`. For exact outer journal widths set `export.crop` to `page`, since `tight_in_page` trims margins.
 
+For paired XPS spectra, follow [native gradients and vertical guides](references/xps_pairs.md) before exporting.
+
 ## Protect inputs and verify delivery
 
 Run `validate task_config.json` before `run task_config.json` with matching journal and style options. Use a fresh output directory. Without Origin, add `--skip-origin` to run and label results as offline previews.
