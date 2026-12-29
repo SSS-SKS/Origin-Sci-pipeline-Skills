@@ -213,6 +213,8 @@ powershell -ExecutionPolicy Bypass -File .\skills\origin-sci-pipeline\scripts\in
 <a id="plate-2"></a>
 
 #### 拼版 2 · 电化学动力学与原位二维场
+
+[Python 自动绘图与模拟示例](examples/electrochem_gallery/README.md) · 8 类电化学、电池与 DFT 图，支持渐变实心球和 CSV 输入。
 <sub>画框对齐 <code>3×3</code> 网格 · <code>183.0 × 119.4 mm</code> · Times New Roman Bold <code>(a)–(i)</code></sub>
 
 <p align="center">
