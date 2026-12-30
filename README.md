@@ -214,6 +214,8 @@ powershell -ExecutionPolicy Bypass -File .\skills\origin-sci-pipeline\scripts\in
 
 #### 拼版 2 · 电化学动力学与原位二维场
 
+[DFT 绘图模板与预览](examples/dft_gallery/README.md) · 自旋 PDOS、d 带中心、COHP、自由能构型、二维火山图、差分电荷、NEB 和吸附能关联。
+
 [Python 自动绘图与模拟示例](examples/electrochem_gallery/README.md) · 8 类电化学、电池与 DFT 图，支持渐变实心球和 CSV 输入。
 <sub>画框对齐 <code>3×3</code> 网格 · <code>183.0 × 119.4 mm</code> · Times New Roman Bold <code>(a)–(i)</code></sub>
 
